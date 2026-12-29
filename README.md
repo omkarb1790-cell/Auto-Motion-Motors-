@@ -1,7 +1,7 @@
 # Auto-Motion-Motors-
 Auto Motion Motors – Car Sales & Business Performance Dashboard
 
- 1. Project Objective
+1. Project Objective
 
 The main objective of this project is to analyze car sales and business performance using Power BI. The dashboard helps understand sales revenue, profitability, discounts, brand performance, regional sales and fuel-type preferences to support better business decisions.
 
@@ -27,14 +27,14 @@ Total Profit by Brand: Compares brand-wise profitability to understand which bra
 - Average Discount: 5.02%
 - Cars Sold: 1,000
 
- 4. Dashboard Features
+4. Dashboard Features
 
 - Interactive brand, state, fuel type, month and year filters.
 - Dynamic KPI cards and visualizations.
 - Brand-wise, model-wise and regional performance analysis.
 - Easy-to-understand business performance overview.
 
- 5. Tools & Technologies
+5. Tools & Technologies
 
 - Microsoft Power BI
 - Power Query
@@ -45,4 +45,4 @@ Total Profit by Brand: Compares brand-wise profitability to understand which bra
 
 This project provides an overall view of Auto Motion Motors' sales and profitability. It helps identify top-performing brands and models, understand regional sales distribution, analyze monthly trends and evaluate fuel-type preferences. These insights can support better business planning, pricing strategies and profitability improvement.
 
-Over View Of Project :
+7. Over View Of Project :https://github.com/omkarb1790-cell/Auto-Motion-Motors-/blob/main/Auto%20Motion%20Analysis%20SC.png
